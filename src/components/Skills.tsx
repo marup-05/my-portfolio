@@ -1,4 +1,3 @@
-
 import { motion } from "motion/react";
 
 import {
@@ -15,11 +14,14 @@ import {
   SiExpress,
   SiMongodb,
   SiMysql,
+  SiJsonwebtokens,
+  SiStripe,
   SiGit,
   SiGithub,
   SiFigma,
   SiVercel,
   SiNetlify,
+  SiNpm,
 } from "react-icons/si";
 
 import { FaCss3Alt, FaShieldAlt, FaWindows } from "react-icons/fa";
@@ -54,6 +56,8 @@ const skillGroups = [
       { name: "MongoDB", icon: SiMongodb, color: "text-green-400", detail: "NoSQL database" },
       { name: "MySQL", icon: SiMysql, color: "text-sky-300", detail: "Relational database" },
       { name: "Better Auth", icon: FaShieldAlt, color: "text-violet-300", detail: "Authentication" },
+      { name: "JWT", icon: SiJsonwebtokens, color: "text-pink-300", detail: "Token-based authentication" },
+      { name: "Stripe", icon: SiStripe, color: "text-indigo-400", detail: "Payment processing" },
     ],
   },
   {
@@ -64,6 +68,7 @@ const skillGroups = [
       { name: "Git", icon: SiGit, color: "text-orange-400", detail: "Version control" },
       { name: "GitHub", icon: SiGithub, color: "text-white", detail: "Code collaboration" },
       { name: "VS Code", icon: VscVscode, color: "text-blue-400", detail: "Code editor" },
+      { name: "npm", icon: SiNpm, color: "text-red-400", detail: "Package manager" },
       { name: "Figma", icon: SiFigma, color: "text-pink-300", detail: "UI/UX design" },
       { name: "Windows", icon: FaWindows, color: "text-sky-300", detail: "Operating system" },
       { name: "Vercel", icon: SiVercel, color: "text-white", detail: "Web deployment" },
