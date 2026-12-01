@@ -59,7 +59,7 @@ function Preloader() {
               transition={{ duration: 0.6 }}
               className="text-2xl font-extrabold tracking-[0.25em] text-white"
             >
-              MARUP<span className="text-purple-400">.</span>
+              Rahman<span className="text-purple-400">.</span>
             </motion.h2>
 
             <p className="mt-3 text-xs tracking-[0.2em] text-gray-500">

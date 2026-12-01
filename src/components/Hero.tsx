@@ -111,7 +111,7 @@ function Hero() {
           >
             Hi, I'm{" "}
             <span className="bg-gradient-to-r from-purple-400 via-violet-300 to-fuchsia-400 bg-clip-text text-transparent">
-              Marup
+            Rahman 
             </span>
             <span className="text-purple-400">.</span>
           </motion.h1>

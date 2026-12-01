@@ -16,7 +16,7 @@ function Navbar() {
             href="#home"
             className="justify-self-start text-lg font-extrabold tracking-wider text-white sm:text-xl"
           >
-            MARUP<span className="text-purple-400">.</span>
+            Rahman<span className="text-purple-400">.</span>
           </a>
 
           {/* Navigation links */}
